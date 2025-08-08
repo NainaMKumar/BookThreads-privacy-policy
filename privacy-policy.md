@@ -46,13 +46,25 @@ We protect your information using secure authentication, encryption, and storage
 
 ---
 
-## 6. Changes to This Policy
+## 7. Your Rights
+
+Depending on your location, you may have rights under privacy laws such as the **California Consumer Privacy Act (CCPA)** or **GDPR**, including:
+
+- Accessing or correcting your data  
+- Deleting your data  
+- Opting out of certain data uses  
+
+To exercise these rights, contact us at **[nainamkumar@gmail.com]**.
+
+---
+
+## 8. Changes to This Policy
 
 We may update this Privacy Policy. When we do, we’ll notify you in the app or via email.
 
 ---
 
-## 7. Contact
+## 9. Contact
 
 If you have questions about this policy, please contact us at:  
 📧 **[nainamkumar@gmail.com]**

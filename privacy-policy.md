@@ -48,7 +48,7 @@ We protect your information using secure authentication, encryption, and storage
 
 ## 6. Changes to This Policy
 
-We may update this Privacy Policy.
+We may update this Privacy Policy. When we do, we’ll notify you in the app or via email.
 
 ---
 
